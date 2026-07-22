@@ -1,0 +1,90 @@
+@import url("https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap");
+
+.card {
+    padding: 20px;
+}
+
+.top-image {
+    height: 150px;
+    background-size: cover;
+}
+
+.button {
+    background-color: #0967d2;
+    color: #ffffff;
+    border-radius: 10px;
+    margin-left: 20px;
+}
+
+.second-card {
+    background-color: #0967d219;
+    height: 20vh;
+    background-size: cover;
+    border-radius: 20px;
+    padding: 15px;
+}
+
+.second-card-image {
+    height: 10vh;
+    background-size: cover;
+}
+
+.heading {
+    color: #323f4b;
+    font-family: roboto;
+    margin-left: 20px;
+    margin-top: 15px;
+    font-weight: 500;
+    font-size: 30px;
+}
+
+.second-card-description {
+    color: #707070;
+    font-size: 18px;
+    margin-left: 20px;
+}
+
+.symptoms-card {
+    width: 150px;
+    height: 150px;
+    border-radius: 20px;
+    text-align: center;
+    padding: 10px;
+    margin: 20px;
+}
+
+.symptoms-card-image {
+    height: 100px;
+    width: 100px;
+}
+
+.symptoms-card-green {
+    background-color: #3ebd93;
+}
+
+.symptoms-card-pink {
+    background-color: #e668a7;
+}
+
+.symptoms-card-purple {
+    background-color: #a368fc;
+}
+
+.symptoms-card-description {
+    color: #ffffff;
+    font-family: roboto;
+    font-size: 18px;
+}
+
+.bottom-card {
+    background-color: #e12d3919;
+    height: 19vh;
+    background-size: cover;
+    border-radius: 20px;
+}
+
+.bottom-card-image {
+    height: 8vh;
+    background-size: cover;
+    margin: 20px;
+}
